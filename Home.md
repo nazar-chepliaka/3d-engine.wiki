@@ -1,1 +1,1 @@
-Welcome to the 3d-engine wiki!
+https://uk.wikipedia.org/wiki/Фрейм_(знання)
