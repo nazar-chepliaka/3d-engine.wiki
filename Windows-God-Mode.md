@@ -1,1 +1,1 @@
-Welcome to the 3d-engine wiki!
+![Стара новина](https://raw.githubusercontent.com/nazar-chepliaka/3d-engine/main/assets/screenshots/photo_2022-08-07_15-51-49.jpg)
